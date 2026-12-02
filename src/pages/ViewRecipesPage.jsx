@@ -6,6 +6,7 @@ import { getRecipes } from '../services/RecipeApi'
 function ViewRecipesPage() {
     const { chef } = useAuth()
     const token = chef?.token
+    const chefId = chef?.chefId
     const [recipeResult, setRecipeResult] = useState({
         token: null,
         recipes: [],
@@ -17,7 +18,7 @@ function ViewRecipesPage() {
 
         let cancelled = false
 
-        getRecipes(token)
+        getRecipes(token, chefId)
             .then(data => {
                 if (!cancelled) {
                     setRecipeResult({

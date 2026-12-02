@@ -19,6 +19,7 @@ function RegisterForm({setErrorMessage}) {
             password
         );
         setChef({
+          chefId: response.chefId,
           username: username,
           token: response.token
         });
