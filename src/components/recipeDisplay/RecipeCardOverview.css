@@ -1,0 +1,43 @@
+.recipe-card-overview {
+    display: grid;
+    place-items: center;
+    min-width: 0;
+    min-height: 84px;
+    padding: 0.8rem;
+    color: #38291f;
+    text-align: center;
+    font: 700 0.95rem/1.35 Georgia, 'Times New Roman', serif;
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            #fff9e9 0,
+            #fff9e9 24px,
+            #e8dcc5 25px,
+            #fff9e9 26px
+        );
+    border: 1px solid #d5c6a9;
+    border-radius: 3px;
+    box-shadow: 0 3px 7px rgba(30, 18, 10, 0.16);
+    cursor: pointer;
+    transition: box-shadow 160ms ease, transform 160ms ease;
+}
+
+.recipe-card-overview:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(30, 18, 10, 0.24);
+}
+
+.recipe-card-overview:focus-visible {
+    outline: 3px solid #f5ca7a;
+    outline-offset: 3px;
+}
+
+.recipe-card-overview__title {
+    overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .recipe-card-overview {
+        transition: none;
+    }
+}

@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import RecipeCardTest from './RecipeCardTest'
 import './RecipeBoxTest.css'
-import recipeBoxImage from '../../assets/images/recipebox.jpg'
+import recipeBoxImage from '../../../assets/images/recipebox.jpg'
 
 const MAX_CARDS_IN_BOX = 8
 const RECIPES_PER_PAGE = 8
